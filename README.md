@@ -4,6 +4,10 @@ A completed learning archive of hands-on embedded systems, electronics, and firm
 
 This repository documents my progression from basic GPIO exercises to integrated ESP32 systems involving displays, networking, timing, automation, RFID, sensors, and actuators. I am keeping it as a record of the fundamentals I built before moving into larger, more original engineering projects.
 
+## Browse the archive
+
+[**Complete project catalog (47 project folders)**](PROJECT_INDEX.md) — organized by engineering topic, with source and media counts. For larger systems, continue to [Engineering Systems Lab](https://github.com/crashcreeper99/Engineering-Systems-Lab-); for invention and flagship work, visit [Joyratech Innovation Lab](https://github.com/crashcreeper99/joyratech-innovation-lab-).
+
 ## Featured Builds
 
 ### [RFID Attendance Check-In System](./RFID%20Attendance%20Check-In%20System)
